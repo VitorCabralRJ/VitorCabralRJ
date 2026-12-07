@@ -33,10 +33,10 @@ Este GitHub é o meu **diário de laboratório**: cenários que monto, testo e d
 
 | Projeto | Descrição |
 |---|---|
-| [homelab-infra](https://github.com/SEU-USUARIO/homelab-infra) | Topologia, rede e servidores do meu laboratório |
-| [ad-hybrid-lab](https://github.com/SEU-USUARIO/ad-hybrid-lab) | AD on-premises + sincronização com Entra ID |
-| [entra-id-lab](https://github.com/SEU-USUARIO/entra-id-lab) | Acesso Condicional, MFA, grupos dinâmicos, PIM |
-| [powershell-admin-toolkit](https://github.com/SEU-USUARIO/powershell-admin-toolkit) | Scripts de administração com modo simulação (`-WhatIf`) |
+| 🚧 Em construção | Topologia, rede e servidores do meu laboratório |
+| 🚧 Em construção | AD on-premises + sincronização com Entra ID |
+| 🚧 Em construção | Acesso Condicional, MFA, grupos dinâmicos, PIM |
+| 🚧 Em construção | Scripts de administração com modo simulação (`-WhatIf`) |
 
 ---
 
